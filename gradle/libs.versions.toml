@@ -1,0 +1,8 @@
+[versions]
+boot = "4.0.0-M3"
+spring = "7.0.0-M9"
+
+[libraries]
+spring-beans = {module = "org.springframework:spring-beans", version.ref = "spring"}
+spring-boot-web = { module = "org.springframework.boot:spring-boot-starter-web", version.ref = "boot" }
+spring-boot-test = { module = "org.springframework.boot:spring-boot-starter-test", version.ref = "boot" }
